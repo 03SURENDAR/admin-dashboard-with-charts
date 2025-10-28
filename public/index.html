@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard with Charts</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="dashboard-container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h2>Admin</h2>
+        <button id="toggleSidebar">☰</button>
+      </div>
+      <nav class="sidebar-nav">
+        <ul>
+          <li class="active"><a href="#">Dashboard</a></li>
+          <li><a href="#">Analytics</a></li>
+          <li><a href="#">Users</a></li>
+          <li><a href="#">Reports</a></li>
+          <li><a href="#">Settings</a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-footer">
+        <button id="themeToggle">🌙 Dark Mode</button>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header class="main-header">
+        <h1>Dashboard Overview</h1>
+        <div class="user-profile">
+          <img src="https://i.pravatar.cc/50" alt="User Avatar">
+          <span>Admin User</span>
+        </div>
+      </header>
+
+      <section class="cards">
+        <div class="card">
+          <h3>Total Users</h3>
+          <p id="totalUsers">12,450</p>
+        </div>
+        <div class="card">
+          <h3>Sales</h3>
+          <p id="totalSales">$245,800</p>
+        </div>
+        <div class="card">
+          <h3>Revenue</h3>
+          <p id="totalRevenue">$1,024,000</p>
+        </div>
+        <div class="card">
+          <h3>Growth</h3>
+          <p id="growthRate">+12.8%</p>
+        </div>
+      </section>
+
+      <section class="charts-section">
+        <div class="chart-container">
+          <h3>Sales Overview</h3>
+          <canvas id="salesChart"></canvas>
+        </div>
+        <div class="chart-container">
+          <h3>Users by Region</h3>
+          <canvas id="usersChart"></canvas>
+        </div>
+      </section>
+
+      <section class="table-section">
+        <h3>Recent Transactions</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Customer</th>
+              <th>Amount</th>
+              <th>Status</th>
+              <th>Date</th>
+            </tr>
+          </thead>
+          <tbody id="transactionTable"></tbody>
+        </table>
+      </section>
+
+      <footer>
+        <p>© 2025 Admin Dashboard. All Rights Reserved.</p>
+      </footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
